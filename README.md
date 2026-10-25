@@ -34,8 +34,6 @@ Organising and structuring data—from generic, language-level building blocks u
 - [**Clade**](https://gitlab.com/open-works/clade) — a [Django-based](https://www.djangoproject.com/) module for building and managing hierarchical data models and published on [pypi.org](https://pypi.org/project/django-clade/) and also published as a Django component on [Django Packages](https://djangopackages.org/packages/p/clade/). Its documentation is available on [Read the Docs](https://clade.readthedocs.io/en/stable/index.html)
 ### Formal languages & computation theory
 
-### Formal languages & computation theory
-
 - [**Automata**](https://github.com/biface/automata) — a study of automata, languages, and formal grammars, published
   on [pypi.org](https://pypi.org/project/fsm-tools/) and documented on [Read the Docs](https://fsm-tools.readthedocs.io/)
 
@@ -51,7 +49,8 @@ thirty years ago—applied to a specific physical/chemical domain.
 
 Tools built to support the other projects, rather than a domain of their own.
 
-- [**Dynamic CLI**](https://github.com/biface/dcli) — also published on [crates.io](https://crates.io/crates/dynamic-cli)
+- [**Dynamic CLI**](https://github.com/biface/dcli) is a configurable CLI library — also published on [crates.io](https://crates.io/crates/dynamic-cli). It is my very first Rust project and is intended for use in my other projects for simulation tools.
+- [**Kiln**](https://gitlab.com/open-works/kiln) is a suite of tools for preparing and tracking a development project using dedicated code.
 
 ---
 
