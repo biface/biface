@@ -30,7 +30,7 @@ Organising and structuring data—from generic, language-level building blocks u
   > This project is first and foremost an exercise in relearning the fundamental algorithms of data structures. It is published for educational purposes and is not intended for use in production.
   >
   > This project also provided an opportunity to explore the generation of documentation using [`sphinx-doc`](https://www.sphinx-doc.org/en/master/) and the use of the documentation’s internationalisation features.
-- [**Translation management**](https://github.com/biface/i18n) — inspired by Babel, structuring multilingual content with support for multiple translations and plural forms, published on [pypi.org](https://pypi.org/project/pyi18t-tools/)
+- [**Translation management**](https://github.com/biface/pyi18t-tools) — inspired by Babel, structuring multilingual content with support for multiple translations and plural forms, published on [pypi.org](https://pypi.org/project/pyi18t-tools/) and documentation on [Read the docs](https://pyi18t-tools.readthedocs.io/en/stable/)
 - [**Clade**](https://gitlab.com/open-works/clade) — a [Django-based](https://www.djangoproject.com/) module for building and managing hierarchical data models and published on [pypi.org](https://pypi.org/project/django-clade/) and also published as a Django component on [Django Packages](https://djangopackages.org/packages/p/clade/). Its documentation is available on [Read the Docs](https://clade.readthedocs.io/en/stable/index.html)
 ### Formal languages & computation theory
 
@@ -49,7 +49,7 @@ thirty years ago—applied to a specific physical/chemical domain.
 
 Tools built to support the other projects, rather than a domain of their own.
 
-- [**Dynamic CLI**](https://github.com/biface/dcli) is a configurable CLI library — also published on [crates.io](https://crates.io/crates/dynamic-cli). It is my very first Rust project and is intended for use in my other projects for simulation tools.
+- [**Dynamic CLI**](https://github.com/biface/dynamic-cli) is a configurable CLI library — also published on [crates.io](https://crates.io/crates/dynamic-cli). It is my very first Rust project and is intended for use in my other projects for simulation tools.
 - [**Kiln**](https://gitlab.com/open-works/kiln) is a suite of tools for preparing and tracking a development project using dedicated code.
 
 ---
